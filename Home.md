@@ -3,14 +3,14 @@
 * **Rename the folder to 'baseMapping'** , you should know have a Content/baseMapping folder
 * Start the unreal project
 
-# Initial Setup
+# Initial Setup (Gamemode maker)
 * Rename the baseMapping folder **in unreal** to a name corresponding to your package : eg : vzombiesMapping
 * Open ?/Generator/WBP_BaseMapConfig_Generator
 * Go to Graph
 * Edit CALLED_EVENT_NAME default value to an unique value of your choice
 * ![image](https://github.com/vugi99/universal-mapping-base/assets/43786647/aad3ff96-dc5d-4c35-b0b6-1c75b1f3d642)
 
-# Creating Placeholders
+# Creating Placeholders (Gamemode maker)
 * There are some examples in Placeholders/Examples (you can duplicate them directly and edit them)
 * Right click on Base_Placeholder and click "Create Child Blueprint Class"
 * Open it
@@ -38,14 +38,14 @@ end)
 ```
 * Gen behaviors bool : Actor Loc, Actor Rot, Actor Scale (Do you need that actor loc, rot and scale exported for that placeholder ?)
 
-# Placing placeholders
+# Placing placeholders (Mapper)
 * Drag one onto your map
 * Edit it's variables, location, rotation and scale
 * ![image](https://github.com/vugi99/universal-mapping-base/assets/43786647/e3f9b86d-43e9-4cb0-b4be-7945749d62b6)
 * Done
 
 
-# Generating Map Config
+# Generating Map Config (Mapper)
 * Open the map where you want to generate the config
 * Right click on Generator/WBP_BaseMapConfig_Generator and select "Run Editor Utility Widget"
 * ![image](https://github.com/vugi99/universal-mapping-base/assets/43786647/75e6429c-7540-4af2-9fcb-17aa86ef792a)
