@@ -36,5 +36,7 @@ Package.Subscribe("Load", function()
 	Events.Call("BASE_MAP_CONFIG", test_C)
 end)
 ```
+* Gen behaviors bool : Actor Loc, Actor Rot, Actor Scale (Do you need that actor loc, rot and scale exported for that placeholder ?)
 
-
+# Placing placeholders
+* Drag one 
