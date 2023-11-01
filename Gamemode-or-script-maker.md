@@ -1,11 +1,11 @@
-# Initial Setup (Gamemode maker)
+# Initial Setup
 * Rename the baseMapping folder **in unreal** to a name corresponding to your package : eg : vzombiesMapping
 * Open ?/Generator/WBP_BaseMapConfig_Generator
 * Go to Graph
 * Edit CALLED_EVENT_NAME default value to an unique value of your choice
 * ![image](https://github.com/vugi99/universal-mapping-base/assets/43786647/aad3ff96-dc5d-4c35-b0b6-1c75b1f3d642)
 
-# Creating Placeholders (Gamemode maker)
+# Creating Placeholders
 * There are some examples in Placeholders/Examples (you can duplicate them directly and edit them)
 * Right click on Base_Placeholder and click "Create Child Blueprint Class"
 * Open it
