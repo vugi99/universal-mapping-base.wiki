@@ -1,1 +1,40 @@
-Welcome to the universal-mapping-base wiki!
+# Install
+* Clone or unzip the zip file in : 'your_unreal_project'/Content
+* **Rename the folder to 'baseMapping'** , you should know have a Content/baseMapping folder
+* Start the unreal project
+
+# Initial Setup
+* Rename the baseMapping folder **in unreal** to a name corresponding to your package : eg : vzombiesMapping
+* Open ?/Generator/WBP_BaseMapConfig_Generator
+* Go to Graph
+* Edit CALLED_EVENT_NAME default value to an unique value of your choice
+![image](https://github.com/vugi99/universal-mapping-base/assets/43786647/aad3ff96-dc5d-4c35-b0b6-1c75b1f3d642)
+
+# Creating Placeholders
+* There are some examples in Placeholders/Examples (you can duplicate them directly and edit them)
+* Right click on Base_Placeholder and click "Create Child Blueprint Class"
+* Open it
+* Enable Show Inherited Variables
+![image](https://github.com/vugi99/universal-mapping-base/assets/43786647/4cd66536-cfeb-4bdc-b13a-05b0f0504720)
+* You can add config keys in the corresponding type, for example let's create a string config key
+![image](https://github.com/vugi99/universal-mapping-base/assets/43786647/a06a133d-04cc-4f13-a40f-7009adb10aae)
+* You can place it and edit it's string config
+![image](https://github.com/vugi99/universal-mapping-base/assets/43786647/e3f9b86d-43e9-4cb0-b4be-7945749d62b6)
+* Generator output : 
+```
+test_C = {
+    name = "test_C",
+    data = {},
+}
+table.insert(test_C.data, {
+    somestrconfig = "not_def",
+})
+
+
+
+Package.Subscribe("Load", function()
+	Events.Call("BASE_MAP_CONFIG", test_C)
+end)
+```
+
+
