@@ -60,6 +60,9 @@ end)
 * Small tutorial on your wiki on how to use it (placing placeholders and exporting map config)
 * documentation about your placeholders
 
+# Updating the base mapping tool
+* At your own risk
+
 # Issues
 * World partition causes the placeholders to unload, breaking the generator that misses some placeholders, to fix it you need to load the whole map then run the generator
 
