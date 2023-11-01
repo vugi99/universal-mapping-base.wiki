@@ -32,3 +32,12 @@ Package.Subscribe("Load", function()
 end)
 ```
 * Gen behaviors bool : Actor Loc, Actor Rot, Actor Scale (Do you need that actor loc, rot and scale exported for that placeholder ?)
+
+# Distributing the mapping tool
+* Put your unreal Mapping folder (in Content) on github
+* Tell the mapper the folder name so he don't put a wrong name and breaks all references
+* Small tutorial on your wiki on how to use it (placing placeholders and exporting map config)
+* documentation about your placeholders
+
+# Updating the base mapping tool
+* At your own risk
