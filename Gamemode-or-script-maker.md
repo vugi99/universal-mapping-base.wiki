@@ -1,3 +1,8 @@
+# Install
+* Clone or unzip the zip file in : 'your_unreal_project'/Content
+* **Rename the folder to 'baseMapping'** , you should know have a Content/baseMapping folder
+* Start the unreal project
+
 # Initial Setup
 * Rename the baseMapping folder **in unreal** to a name corresponding to your package : eg : vzombiesMapping
 * Open ?/Generator/WBP_BaseMapConfig_Generator
