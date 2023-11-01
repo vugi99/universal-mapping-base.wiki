@@ -55,7 +55,8 @@ end)
 * Put the output in your map-package as a lua script in (Server/Index.lua or Shared/Index.lua or Client/Index.lua **depending on what the gamemode/script needs** )
 
 # Distributing the mapping tool
-* Put your Mapping folder on github
+* Put your unreal Mapping folder (in Content) on github
+* Tell the mapper the folder name so he don't put a wrong name and breaks all references
 * Small tutorial on your wiki on how to use it (placing placeholders and exporting map config)
 * documentation about your placeholders
 
