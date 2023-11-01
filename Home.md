@@ -54,13 +54,13 @@ end)
 * Click on the output then press CTRL-A then CTRL-C to copy the output
 * Put the output in your map-package as a lua script in (Server/Index.lua or Shared/Index.lua or Client/Index.lua **depending on what the gamemode/script needs** )
 
-# Distributing the mapping tool
+# Distributing the mapping tool (Gamemode maker)
 * Put your unreal Mapping folder (in Content) on github
 * Tell the mapper the folder name so he don't put a wrong name and breaks all references
 * Small tutorial on your wiki on how to use it (placing placeholders and exporting map config)
 * documentation about your placeholders
 
-# Updating the base mapping tool
+# Updating the base mapping tool (Gamemode maker)
 * At your own risk
 
 # Issues
